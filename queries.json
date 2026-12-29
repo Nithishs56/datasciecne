@@ -1,0 +1,42 @@
+[
+  [
+    "Which conditions are airway concepts?",
+    "PREFIX c: <https://example.org/clinic/> SELECT DISTINCT ?x WHERE { ?x a c:Airway } ORDER BY ?x",
+    "C03 C07 C17 C40"
+  ],
+  [
+    "Which check is linked to C01?",
+    "PREFIX c: <https://example.org/clinic/> SELECT DISTINCT ?x WHERE { c:C01 c:requiresCheck ?x } ORDER BY ?x",
+    "T01"
+  ],
+  [
+    "Which patient has C01?",
+    "PREFIX c: <https://example.org/clinic/> SELECT DISTINCT ?x WHERE { ?x c:hasCondition c:C01 } ORDER BY ?x",
+    "U1"
+  ],
+  [
+    "Which check follows for U1?",
+    "PREFIX c: <https://example.org/clinic/> SELECT DISTINCT ?x WHERE { c:U1 c:patientCheck ?x } ORDER BY ?x",
+    "T01"
+  ],
+  [
+    "Which code maps to C02?",
+    "PREFIX c: <https://example.org/clinic/> SELECT DISTINCT ?x WHERE { c:C02 c:code ?x } ORDER BY ?x",
+    "E11.9"
+  ],
+  [
+    "Which symptom is recorded for U1?",
+    "PREFIX c: <https://example.org/clinic/> SELECT DISTINCT ?x WHERE { c:U1 c:hasSymptom ?x } ORDER BY ?x",
+    "sym_headache"
+  ],
+  [
+    "Which policy supports A1?",
+    "PREFIX c: <https://example.org/clinic/> SELECT DISTINCT ?x WHERE { c:A1 c:cites ?x } ORDER BY ?x",
+    "P1"
+  ],
+  [
+    "Which concept matches HTN?",
+    "PREFIX c: <https://example.org/clinic/> SELECT DISTINCT ?x WHERE { ?x c:alias \"HTN\" } ORDER BY ?x",
+    "C01"
+  ]
+]

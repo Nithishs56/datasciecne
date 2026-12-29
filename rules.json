@@ -1,0 +1,2682 @@
+[
+  {
+    "id": "R001",
+    "needs": [
+      "C01",
+      "suspected"
+    ],
+    "out": "Verify ABPM",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R002",
+    "needs": [
+      "C01",
+      "confirmed"
+    ],
+    "out": "review:C01",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R003",
+    "needs": [
+      "review:C01",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Essential hypertension",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R004",
+    "needs": [
+      "C01",
+      "complex"
+    ],
+    "out": "Refer for Essential hypertension review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R005",
+    "needs": [
+      "C02",
+      "suspected"
+    ],
+    "out": "Verify HbA1c",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R006",
+    "needs": [
+      "C02",
+      "confirmed"
+    ],
+    "out": "review:C02",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R007",
+    "needs": [
+      "review:C02",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Type 2 diabetes without complications",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R008",
+    "needs": [
+      "C02",
+      "complex"
+    ],
+    "out": "Refer for Type 2 diabetes without complications review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R009",
+    "needs": [
+      "C03",
+      "suspected"
+    ],
+    "out": "Verify Spirometry",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R010",
+    "needs": [
+      "C03",
+      "confirmed"
+    ],
+    "out": "review:C03",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R011",
+    "needs": [
+      "review:C03",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Unspecified uncomplicated asthma",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R012",
+    "needs": [
+      "C03",
+      "complex"
+    ],
+    "out": "Refer for Unspecified uncomplicated asthma review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R013",
+    "needs": [
+      "C04",
+      "suspected"
+    ],
+    "out": "Verify Mood assessment",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R014",
+    "needs": [
+      "C04",
+      "confirmed"
+    ],
+    "out": "review:C04",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R015",
+    "needs": [
+      "review:C04",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Unspecified depression",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R016",
+    "needs": [
+      "C04",
+      "complex"
+    ],
+    "out": "Refer for Unspecified depression review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R017",
+    "needs": [
+      "C05",
+      "suspected"
+    ],
+    "out": "Verify TSH",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R018",
+    "needs": [
+      "C05",
+      "confirmed"
+    ],
+    "out": "review:C05",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R019",
+    "needs": [
+      "review:C05",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Unspecified hypothyroidism",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R020",
+    "needs": [
+      "C05",
+      "complex"
+    ],
+    "out": "Refer for Unspecified hypothyroidism review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R021",
+    "needs": [
+      "C06",
+      "suspected"
+    ],
+    "out": "Verify Lipid panel",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R022",
+    "needs": [
+      "C06",
+      "confirmed"
+    ],
+    "out": "review:C06",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R023",
+    "needs": [
+      "review:C06",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Unspecified hyperlipidaemia",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R024",
+    "needs": [
+      "C06",
+      "complex"
+    ],
+    "out": "Refer for Unspecified hyperlipidaemia review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R025",
+    "needs": [
+      "C07",
+      "suspected"
+    ],
+    "out": "Verify Pulmonary function test",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R026",
+    "needs": [
+      "C07",
+      "confirmed"
+    ],
+    "out": "review:C07",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R027",
+    "needs": [
+      "review:C07",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Unspecified COPD",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R028",
+    "needs": [
+      "C07",
+      "complex"
+    ],
+    "out": "Refer for Unspecified COPD review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R029",
+    "needs": [
+      "C08",
+      "suspected"
+    ],
+    "out": "Verify Reflux history",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R030",
+    "needs": [
+      "C08",
+      "confirmed"
+    ],
+    "out": "review:C08",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R031",
+    "needs": [
+      "review:C08",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Reflux without oesophagitis",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R032",
+    "needs": [
+      "C08",
+      "complex"
+    ],
+    "out": "Refer for Reflux without oesophagitis review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R033",
+    "needs": [
+      "C09",
+      "suspected"
+    ],
+    "out": "Verify Headache diary",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R034",
+    "needs": [
+      "C09",
+      "confirmed"
+    ],
+    "out": "review:C09",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R035",
+    "needs": [
+      "review:C09",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Unspecified migraine without status, not intractable",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R036",
+    "needs": [
+      "C09",
+      "complex"
+    ],
+    "out": "Refer for Unspecified migraine without status, not intractable review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R037",
+    "needs": [
+      "C10",
+      "suspected"
+    ],
+    "out": "Verify Ferritin",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R038",
+    "needs": [
+      "C10",
+      "confirmed"
+    ],
+    "out": "review:C10",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R039",
+    "needs": [
+      "review:C10",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Unspecified iron deficiency anaemia",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R040",
+    "needs": [
+      "C10",
+      "complex"
+    ],
+    "out": "Refer for Unspecified iron deficiency anaemia review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R041",
+    "needs": [
+      "C11",
+      "suspected"
+    ],
+    "out": "Verify eGFR",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R042",
+    "needs": [
+      "C11",
+      "confirmed"
+    ],
+    "out": "review:C11",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R043",
+    "needs": [
+      "review:C11",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Chronic kidney disease",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R044",
+    "needs": [
+      "C11",
+      "complex"
+    ],
+    "out": "Refer for Chronic kidney disease review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R045",
+    "needs": [
+      "C12",
+      "suspected"
+    ],
+    "out": "Verify Serum urate",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R046",
+    "needs": [
+      "C12",
+      "confirmed"
+    ],
+    "out": "review:C12",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R047",
+    "needs": [
+      "review:C12",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Gout",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R048",
+    "needs": [
+      "C12",
+      "complex"
+    ],
+    "out": "Refer for Gout review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R049",
+    "needs": [
+      "C13",
+      "suspected"
+    ],
+    "out": "Verify Joint examination",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R050",
+    "needs": [
+      "C13",
+      "confirmed"
+    ],
+    "out": "review:C13",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R051",
+    "needs": [
+      "review:C13",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Osteoarthritis",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R052",
+    "needs": [
+      "C13",
+      "complex"
+    ],
+    "out": "Refer for Osteoarthritis review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R053",
+    "needs": [
+      "C14",
+      "suspected"
+    ],
+    "out": "Verify Bone density",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R054",
+    "needs": [
+      "C14",
+      "confirmed"
+    ],
+    "out": "review:C14",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R055",
+    "needs": [
+      "review:C14",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Osteoporosis",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R056",
+    "needs": [
+      "C14",
+      "complex"
+    ],
+    "out": "Refer for Osteoporosis review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R057",
+    "needs": [
+      "C15",
+      "suspected"
+    ],
+    "out": "Verify Anxiety assessment",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R058",
+    "needs": [
+      "C15",
+      "confirmed"
+    ],
+    "out": "review:C15",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R059",
+    "needs": [
+      "review:C15",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Anxiety",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R060",
+    "needs": [
+      "C15",
+      "complex"
+    ],
+    "out": "Refer for Anxiety review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R061",
+    "needs": [
+      "C16",
+      "suspected"
+    ],
+    "out": "Verify Sleep diary",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R062",
+    "needs": [
+      "C16",
+      "confirmed"
+    ],
+    "out": "review:C16",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R063",
+    "needs": [
+      "review:C16",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Insomnia",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R064",
+    "needs": [
+      "C16",
+      "complex"
+    ],
+    "out": "Refer for Insomnia review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R065",
+    "needs": [
+      "C17",
+      "suspected"
+    ],
+    "out": "Verify Nasal examination",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R066",
+    "needs": [
+      "C17",
+      "confirmed"
+    ],
+    "out": "review:C17",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R067",
+    "needs": [
+      "review:C17",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Allergic rhinitis",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R068",
+    "needs": [
+      "C17",
+      "complex"
+    ],
+    "out": "Refer for Allergic rhinitis review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R069",
+    "needs": [
+      "C18",
+      "suspected"
+    ],
+    "out": "Verify Skin examination",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R070",
+    "needs": [
+      "C18",
+      "confirmed"
+    ],
+    "out": "review:C18",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R071",
+    "needs": [
+      "review:C18",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Eczema",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R072",
+    "needs": [
+      "C18",
+      "complex"
+    ],
+    "out": "Refer for Eczema review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R073",
+    "needs": [
+      "C19",
+      "suspected"
+    ],
+    "out": "Verify Skin area assessment",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R074",
+    "needs": [
+      "C19",
+      "confirmed"
+    ],
+    "out": "review:C19",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R075",
+    "needs": [
+      "review:C19",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Psoriasis",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R076",
+    "needs": [
+      "C19",
+      "complex"
+    ],
+    "out": "Refer for Psoriasis review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R077",
+    "needs": [
+      "C20",
+      "suspected"
+    ],
+    "out": "Verify Lesion count",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R078",
+    "needs": [
+      "C20",
+      "confirmed"
+    ],
+    "out": "review:C20",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R079",
+    "needs": [
+      "review:C20",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Acne",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R080",
+    "needs": [
+      "C20",
+      "complex"
+    ],
+    "out": "Refer for Acne review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R081",
+    "needs": [
+      "C21",
+      "suspected"
+    ],
+    "out": "Verify BMI",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R082",
+    "needs": [
+      "C21",
+      "confirmed"
+    ],
+    "out": "review:C21",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R083",
+    "needs": [
+      "review:C21",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Obesity",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R084",
+    "needs": [
+      "C21",
+      "complex"
+    ],
+    "out": "Refer for Obesity review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R085",
+    "needs": [
+      "C22",
+      "suspected"
+    ],
+    "out": "Verify ECG",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R086",
+    "needs": [
+      "C22",
+      "confirmed"
+    ],
+    "out": "review:C22",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R087",
+    "needs": [
+      "review:C22",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Atrial fibrillation",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R088",
+    "needs": [
+      "C22",
+      "complex"
+    ],
+    "out": "Refer for Atrial fibrillation review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R089",
+    "needs": [
+      "C23",
+      "suspected"
+    ],
+    "out": "Verify Echocardiogram",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R090",
+    "needs": [
+      "C23",
+      "confirmed"
+    ],
+    "out": "review:C23",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R091",
+    "needs": [
+      "review:C23",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Heart failure",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R092",
+    "needs": [
+      "C23",
+      "complex"
+    ],
+    "out": "Refer for Heart failure review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R093",
+    "needs": [
+      "C24",
+      "suspected"
+    ],
+    "out": "Verify Cardiac history",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R094",
+    "needs": [
+      "C24",
+      "confirmed"
+    ],
+    "out": "review:C24",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R095",
+    "needs": [
+      "review:C24",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Coronary artery disease",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R096",
+    "needs": [
+      "C24",
+      "complex"
+    ],
+    "out": "Refer for Coronary artery disease review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R097",
+    "needs": [
+      "C25",
+      "suspected"
+    ],
+    "out": "Verify Seizure diary",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R098",
+    "needs": [
+      "C25",
+      "confirmed"
+    ],
+    "out": "review:C25",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R099",
+    "needs": [
+      "review:C25",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Epilepsy",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R100",
+    "needs": [
+      "C25",
+      "complex"
+    ],
+    "out": "Refer for Epilepsy review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R101",
+    "needs": [
+      "C26",
+      "suspected"
+    ],
+    "out": "Verify Motor assessment",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R102",
+    "needs": [
+      "C26",
+      "confirmed"
+    ],
+    "out": "review:C26",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R103",
+    "needs": [
+      "review:C26",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Parkinson disease",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R104",
+    "needs": [
+      "C26",
+      "complex"
+    ],
+    "out": "Refer for Parkinson disease review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R105",
+    "needs": [
+      "C27",
+      "suspected"
+    ],
+    "out": "Verify Cognitive assessment",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R106",
+    "needs": [
+      "C27",
+      "confirmed"
+    ],
+    "out": "review:C27",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R107",
+    "needs": [
+      "review:C27",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Dementia",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R108",
+    "needs": [
+      "C27",
+      "complex"
+    ],
+    "out": "Refer for Dementia review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R109",
+    "needs": [
+      "C28",
+      "suspected"
+    ],
+    "out": "Verify Slit lamp examination",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R110",
+    "needs": [
+      "C28",
+      "confirmed"
+    ],
+    "out": "review:C28",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R111",
+    "needs": [
+      "review:C28",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Cataract",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R112",
+    "needs": [
+      "C28",
+      "complex"
+    ],
+    "out": "Refer for Cataract review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R113",
+    "needs": [
+      "C29",
+      "suspected"
+    ],
+    "out": "Verify Tonometry",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R114",
+    "needs": [
+      "C29",
+      "confirmed"
+    ],
+    "out": "review:C29",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R115",
+    "needs": [
+      "review:C29",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Glaucoma",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R116",
+    "needs": [
+      "C29",
+      "complex"
+    ],
+    "out": "Refer for Glaucoma review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R117",
+    "needs": [
+      "C30",
+      "suspected"
+    ],
+    "out": "Verify Audiometry",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R118",
+    "needs": [
+      "C30",
+      "confirmed"
+    ],
+    "out": "review:C30",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R119",
+    "needs": [
+      "review:C30",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Hearing loss",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R120",
+    "needs": [
+      "C30",
+      "complex"
+    ],
+    "out": "Refer for Hearing loss review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R121",
+    "needs": [
+      "C31",
+      "suspected"
+    ],
+    "out": "Verify Otoscopy",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R122",
+    "needs": [
+      "C31",
+      "confirmed"
+    ],
+    "out": "review:C31",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R123",
+    "needs": [
+      "review:C31",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Otitis media",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R124",
+    "needs": [
+      "C31",
+      "complex"
+    ],
+    "out": "Refer for Otitis media review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R125",
+    "needs": [
+      "C32",
+      "suspected"
+    ],
+    "out": "Verify Sinus assessment",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R126",
+    "needs": [
+      "C32",
+      "confirmed"
+    ],
+    "out": "review:C32",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R127",
+    "needs": [
+      "review:C32",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Sinusitis",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R128",
+    "needs": [
+      "C32",
+      "complex"
+    ],
+    "out": "Refer for Sinusitis review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R129",
+    "needs": [
+      "C33",
+      "suspected"
+    ],
+    "out": "Verify Urine culture",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R130",
+    "needs": [
+      "C33",
+      "confirmed"
+    ],
+    "out": "review:C33",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R131",
+    "needs": [
+      "review:C33",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Urinary tract infection",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R132",
+    "needs": [
+      "C33",
+      "complex"
+    ],
+    "out": "Refer for Urinary tract infection review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R133",
+    "needs": [
+      "C34",
+      "suspected"
+    ],
+    "out": "Verify Renal ultrasound",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R134",
+    "needs": [
+      "C34",
+      "confirmed"
+    ],
+    "out": "review:C34",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R135",
+    "needs": [
+      "review:C34",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Kidney stones",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R136",
+    "needs": [
+      "C34",
+      "complex"
+    ],
+    "out": "Refer for Kidney stones review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R137",
+    "needs": [
+      "C35",
+      "suspected"
+    ],
+    "out": "Verify Tissue transglutaminase",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R138",
+    "needs": [
+      "C35",
+      "confirmed"
+    ],
+    "out": "review:C35",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R139",
+    "needs": [
+      "review:C35",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Coeliac disease",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R140",
+    "needs": [
+      "C35",
+      "complex"
+    ],
+    "out": "Refer for Coeliac disease review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R141",
+    "needs": [
+      "C36",
+      "suspected"
+    ],
+    "out": "Verify Liver ultrasound",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R142",
+    "needs": [
+      "C36",
+      "confirmed"
+    ],
+    "out": "review:C36",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R143",
+    "needs": [
+      "review:C36",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Fatty liver disease",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R144",
+    "needs": [
+      "C36",
+      "complex"
+    ],
+    "out": "Refer for Fatty liver disease review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R145",
+    "needs": [
+      "C37",
+      "suspected"
+    ],
+    "out": "Verify Bowel history",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R146",
+    "needs": [
+      "C37",
+      "confirmed"
+    ],
+    "out": "review:C37",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R147",
+    "needs": [
+      "review:C37",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Irritable bowel syndrome",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R148",
+    "needs": [
+      "C37",
+      "complex"
+    ],
+    "out": "Refer for Irritable bowel syndrome review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R149",
+    "needs": [
+      "C38",
+      "suspected"
+    ],
+    "out": "Verify Serum B12",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R150",
+    "needs": [
+      "C38",
+      "confirmed"
+    ],
+    "out": "review:C38",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R151",
+    "needs": [
+      "review:C38",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Vitamin B12 deficiency",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R152",
+    "needs": [
+      "C38",
+      "complex"
+    ],
+    "out": "Refer for Vitamin B12 deficiency review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R153",
+    "needs": [
+      "C39",
+      "suspected"
+    ],
+    "out": "Verify Free T4",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R154",
+    "needs": [
+      "C39",
+      "confirmed"
+    ],
+    "out": "review:C39",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R155",
+    "needs": [
+      "review:C39",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Hyperthyroidism",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R156",
+    "needs": [
+      "C39",
+      "complex"
+    ],
+    "out": "Refer for Hyperthyroidism review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R157",
+    "needs": [
+      "C40",
+      "suspected"
+    ],
+    "out": "Verify Sleep study",
+    "priority": 50,
+    "revision": 1,
+    "source": "P1"
+  },
+  {
+    "id": "R158",
+    "needs": [
+      "C40",
+      "confirmed"
+    ],
+    "out": "review:C40",
+    "priority": 10,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R159",
+    "needs": [
+      "review:C40",
+      "eligible",
+      "preferred"
+    ],
+    "out": "Review preferred plan for Sleep apnoea",
+    "priority": 40,
+    "revision": 1,
+    "source": "P2"
+  },
+  {
+    "id": "R160",
+    "needs": [
+      "C40",
+      "complex"
+    ],
+    "out": "Refer for Sleep apnoea review",
+    "priority": 80,
+    "revision": 1,
+    "source": "P3"
+  },
+  {
+    "id": "R161",
+    "needs": [
+      "candidate:amlodipine",
+      "allergy:amlodipine"
+    ],
+    "out": "Hold amlodipine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R162",
+    "needs": [
+      "candidate:losartan",
+      "allergy:losartan"
+    ],
+    "out": "Hold losartan",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R163",
+    "needs": [
+      "candidate:telmisartan",
+      "allergy:telmisartan"
+    ],
+    "out": "Hold telmisartan",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R164",
+    "needs": [
+      "candidate:ramipril",
+      "allergy:ramipril"
+    ],
+    "out": "Hold ramipril",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R165",
+    "needs": [
+      "candidate:lisinopril",
+      "allergy:lisinopril"
+    ],
+    "out": "Hold lisinopril",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R166",
+    "needs": [
+      "candidate:enalapril",
+      "allergy:enalapril"
+    ],
+    "out": "Hold enalapril",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R167",
+    "needs": [
+      "candidate:valsartan",
+      "allergy:valsartan"
+    ],
+    "out": "Hold valsartan",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R168",
+    "needs": [
+      "candidate:indapamide",
+      "allergy:indapamide"
+    ],
+    "out": "Hold indapamide",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R169",
+    "needs": [
+      "candidate:chlorthalidone",
+      "allergy:chlorthalidone"
+    ],
+    "out": "Hold chlorthalidone",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R170",
+    "needs": [
+      "candidate:hydrochlorothiazide",
+      "allergy:hydrochlorothiazide"
+    ],
+    "out": "Hold hydrochlorothiazide",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R171",
+    "needs": [
+      "candidate:metformin",
+      "allergy:metformin"
+    ],
+    "out": "Hold metformin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R172",
+    "needs": [
+      "candidate:glipizide",
+      "allergy:glipizide"
+    ],
+    "out": "Hold glipizide",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R173",
+    "needs": [
+      "candidate:gliclazide",
+      "allergy:gliclazide"
+    ],
+    "out": "Hold gliclazide",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R174",
+    "needs": [
+      "candidate:sitagliptin",
+      "allergy:sitagliptin"
+    ],
+    "out": "Hold sitagliptin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R175",
+    "needs": [
+      "candidate:linagliptin",
+      "allergy:linagliptin"
+    ],
+    "out": "Hold linagliptin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R176",
+    "needs": [
+      "candidate:empagliflozin",
+      "allergy:empagliflozin"
+    ],
+    "out": "Hold empagliflozin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R177",
+    "needs": [
+      "candidate:dapagliflozin",
+      "allergy:dapagliflozin"
+    ],
+    "out": "Hold dapagliflozin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R178",
+    "needs": [
+      "candidate:semaglutide",
+      "allergy:semaglutide"
+    ],
+    "out": "Hold semaglutide",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R179",
+    "needs": [
+      "candidate:liraglutide",
+      "allergy:liraglutide"
+    ],
+    "out": "Hold liraglutide",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R180",
+    "needs": [
+      "candidate:pioglitazone",
+      "allergy:pioglitazone"
+    ],
+    "out": "Hold pioglitazone",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R181",
+    "needs": [
+      "candidate:salbutamol",
+      "allergy:salbutamol"
+    ],
+    "out": "Hold salbutamol",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R182",
+    "needs": [
+      "candidate:budesonide",
+      "allergy:budesonide"
+    ],
+    "out": "Hold budesonide",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R183",
+    "needs": [
+      "candidate:formoterol",
+      "allergy:formoterol"
+    ],
+    "out": "Hold formoterol",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R184",
+    "needs": [
+      "candidate:fluticasone",
+      "allergy:fluticasone"
+    ],
+    "out": "Hold fluticasone",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R185",
+    "needs": [
+      "candidate:montelukast",
+      "allergy:montelukast"
+    ],
+    "out": "Hold montelukast",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R186",
+    "needs": [
+      "candidate:ipratropium",
+      "allergy:ipratropium"
+    ],
+    "out": "Hold ipratropium",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R187",
+    "needs": [
+      "candidate:tiotropium",
+      "allergy:tiotropium"
+    ],
+    "out": "Hold tiotropium",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R188",
+    "needs": [
+      "candidate:beclometasone",
+      "allergy:beclometasone"
+    ],
+    "out": "Hold beclometasone",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R189",
+    "needs": [
+      "candidate:prednisolone",
+      "allergy:prednisolone"
+    ],
+    "out": "Hold prednisolone",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R190",
+    "needs": [
+      "candidate:salmeterol",
+      "allergy:salmeterol"
+    ],
+    "out": "Hold salmeterol",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R191",
+    "needs": [
+      "candidate:sertraline",
+      "allergy:sertraline"
+    ],
+    "out": "Hold sertraline",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R192",
+    "needs": [
+      "candidate:fluoxetine",
+      "allergy:fluoxetine"
+    ],
+    "out": "Hold fluoxetine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R193",
+    "needs": [
+      "candidate:escitalopram",
+      "allergy:escitalopram"
+    ],
+    "out": "Hold escitalopram",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R194",
+    "needs": [
+      "candidate:citalopram",
+      "allergy:citalopram"
+    ],
+    "out": "Hold citalopram",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R195",
+    "needs": [
+      "candidate:duloxetine",
+      "allergy:duloxetine"
+    ],
+    "out": "Hold duloxetine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R196",
+    "needs": [
+      "candidate:venlafaxine",
+      "allergy:venlafaxine"
+    ],
+    "out": "Hold venlafaxine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R197",
+    "needs": [
+      "candidate:mirtazapine",
+      "allergy:mirtazapine"
+    ],
+    "out": "Hold mirtazapine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R198",
+    "needs": [
+      "candidate:paroxetine",
+      "allergy:paroxetine"
+    ],
+    "out": "Hold paroxetine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R199",
+    "needs": [
+      "candidate:amitriptyline",
+      "allergy:amitriptyline"
+    ],
+    "out": "Hold amitriptyline",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R200",
+    "needs": [
+      "candidate:trazodone",
+      "allergy:trazodone"
+    ],
+    "out": "Hold trazodone",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R201",
+    "needs": [
+      "candidate:atorvastatin",
+      "allergy:atorvastatin"
+    ],
+    "out": "Hold atorvastatin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R202",
+    "needs": [
+      "candidate:pravastatin",
+      "allergy:pravastatin"
+    ],
+    "out": "Hold pravastatin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R203",
+    "needs": [
+      "candidate:rosuvastatin",
+      "allergy:rosuvastatin"
+    ],
+    "out": "Hold rosuvastatin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R204",
+    "needs": [
+      "candidate:simvastatin",
+      "allergy:simvastatin"
+    ],
+    "out": "Hold simvastatin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R205",
+    "needs": [
+      "candidate:ezetimibe",
+      "allergy:ezetimibe"
+    ],
+    "out": "Hold ezetimibe",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R206",
+    "needs": [
+      "candidate:aspirin",
+      "allergy:aspirin"
+    ],
+    "out": "Hold aspirin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R207",
+    "needs": [
+      "candidate:clopidogrel",
+      "allergy:clopidogrel"
+    ],
+    "out": "Hold clopidogrel",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R208",
+    "needs": [
+      "candidate:warfarin",
+      "allergy:warfarin"
+    ],
+    "out": "Hold warfarin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R209",
+    "needs": [
+      "candidate:apixaban",
+      "allergy:apixaban"
+    ],
+    "out": "Hold apixaban",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R210",
+    "needs": [
+      "candidate:rivaroxaban",
+      "allergy:rivaroxaban"
+    ],
+    "out": "Hold rivaroxaban",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R211",
+    "needs": [
+      "candidate:ibuprofen",
+      "allergy:ibuprofen"
+    ],
+    "out": "Hold ibuprofen",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R212",
+    "needs": [
+      "candidate:naproxen",
+      "allergy:naproxen"
+    ],
+    "out": "Hold naproxen",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R213",
+    "needs": [
+      "candidate:paracetamol",
+      "allergy:paracetamol"
+    ],
+    "out": "Hold paracetamol",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R214",
+    "needs": [
+      "candidate:diclofenac",
+      "allergy:diclofenac"
+    ],
+    "out": "Hold diclofenac",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R215",
+    "needs": [
+      "candidate:celecoxib",
+      "allergy:celecoxib"
+    ],
+    "out": "Hold celecoxib",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R216",
+    "needs": [
+      "candidate:allopurinol",
+      "allergy:allopurinol"
+    ],
+    "out": "Hold allopurinol",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R217",
+    "needs": [
+      "candidate:colchicine",
+      "allergy:colchicine"
+    ],
+    "out": "Hold colchicine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R218",
+    "needs": [
+      "candidate:sumatriptan",
+      "allergy:sumatriptan"
+    ],
+    "out": "Hold sumatriptan",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R219",
+    "needs": [
+      "candidate:gabapentin",
+      "allergy:gabapentin"
+    ],
+    "out": "Hold gabapentin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R220",
+    "needs": [
+      "candidate:pregabalin",
+      "allergy:pregabalin"
+    ],
+    "out": "Hold pregabalin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R221",
+    "needs": [
+      "candidate:amoxicillin",
+      "allergy:amoxicillin"
+    ],
+    "out": "Hold amoxicillin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R222",
+    "needs": [
+      "candidate:azithromycin",
+      "allergy:azithromycin"
+    ],
+    "out": "Hold azithromycin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R223",
+    "needs": [
+      "candidate:doxycycline",
+      "allergy:doxycycline"
+    ],
+    "out": "Hold doxycycline",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R224",
+    "needs": [
+      "candidate:clarithromycin",
+      "allergy:clarithromycin"
+    ],
+    "out": "Hold clarithromycin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R225",
+    "needs": [
+      "candidate:nitrofurantoin",
+      "allergy:nitrofurantoin"
+    ],
+    "out": "Hold nitrofurantoin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R226",
+    "needs": [
+      "candidate:ciprofloxacin",
+      "allergy:ciprofloxacin"
+    ],
+    "out": "Hold ciprofloxacin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R227",
+    "needs": [
+      "candidate:cefalexin",
+      "allergy:cefalexin"
+    ],
+    "out": "Hold cefalexin",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R228",
+    "needs": [
+      "candidate:trimethoprim",
+      "allergy:trimethoprim"
+    ],
+    "out": "Hold trimethoprim",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R229",
+    "needs": [
+      "candidate:metronidazole",
+      "allergy:metronidazole"
+    ],
+    "out": "Hold metronidazole",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R230",
+    "needs": [
+      "candidate:cefuroxime",
+      "allergy:cefuroxime"
+    ],
+    "out": "Hold cefuroxime",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R231",
+    "needs": [
+      "candidate:levothyroxine",
+      "allergy:levothyroxine"
+    ],
+    "out": "Hold levothyroxine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R232",
+    "needs": [
+      "candidate:carbimazole",
+      "allergy:carbimazole"
+    ],
+    "out": "Hold carbimazole",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R233",
+    "needs": [
+      "candidate:omeprazole",
+      "allergy:omeprazole"
+    ],
+    "out": "Hold omeprazole",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R234",
+    "needs": [
+      "candidate:pantoprazole",
+      "allergy:pantoprazole"
+    ],
+    "out": "Hold pantoprazole",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R235",
+    "needs": [
+      "candidate:famotidine",
+      "allergy:famotidine"
+    ],
+    "out": "Hold famotidine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R236",
+    "needs": [
+      "candidate:cetirizine",
+      "allergy:cetirizine"
+    ],
+    "out": "Hold cetirizine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R237",
+    "needs": [
+      "candidate:loratadine",
+      "allergy:loratadine"
+    ],
+    "out": "Hold loratadine",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R238",
+    "needs": [
+      "candidate:furosemide",
+      "allergy:furosemide"
+    ],
+    "out": "Hold furosemide",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R239",
+    "needs": [
+      "candidate:spironolactone",
+      "allergy:spironolactone"
+    ],
+    "out": "Hold spironolactone",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  },
+  {
+    "id": "R240",
+    "needs": [
+      "candidate:bisoprolol",
+      "allergy:bisoprolol"
+    ],
+    "out": "Hold bisoprolol",
+    "priority": 100,
+    "revision": 1,
+    "source": "P4"
+  }
+]

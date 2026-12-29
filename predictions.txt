@@ -1,0 +1,4 @@
+29 December 2026 | Before the experimental runs
+Disjointness and exact-count checks should increase validation time and detect injected contradictions missed by hierarchy expansion alone.
+Removing a quarter of the condition pathways should reduce top-choice matches by about 25 percentage points on balanced cases.
+Backward search should inspect fewer clauses for one target. Forward saturation should be preferable for a complete list.

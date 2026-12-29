@@ -1,0 +1,352 @@
+[
+  {
+    "case": {
+      "age": "53",
+      "condition": "C01",
+      "flags": "suspected",
+      "expected": "Verify ABPM"
+    },
+    "plain": "Verify ABPM",
+    "enhanced": "Verify ABPM",
+    "partial": "Manual review",
+    "trace": [
+      "R001 (P1): C01 + suspected -> Verify ABPM"
+    ],
+    "ranked": [
+      "Verify ABPM"
+    ]
+  },
+  {
+    "case": {
+      "age": "47",
+      "condition": "HTN",
+      "flags": "confirmed eligible preferred",
+      "expected": "Review preferred plan for Essential hypertension"
+    },
+    "plain": "Manual review",
+    "enhanced": "Review preferred plan for Essential hypertension",
+    "partial": "Manual review",
+    "trace": [
+      "R002 (P2): C01 + confirmed -> review:C01",
+      "R003 (P2): review:C01 + eligible + preferred -> Review preferred plan for Essential hypertension"
+    ],
+    "ranked": [
+      "Review preferred plan for Essential hypertension"
+    ]
+  },
+  {
+    "case": {
+      "age": "61",
+      "condition": "C02",
+      "flags": "complex confirmed",
+      "expected": "Refer for Type 2 diabetes without complications review"
+    },
+    "plain": "Refer for Type 2 diabetes without complications review",
+    "enhanced": "Refer for Type 2 diabetes without complications review",
+    "partial": "Refer for Type 2 diabetes without complications review",
+    "trace": [
+      "R006 (P2): C02 + confirmed -> review:C02",
+      "R008 (P3): C02 + complex -> Refer for Type 2 diabetes without complications review"
+    ],
+    "ranked": [
+      "Refer for Type 2 diabetes without complications review"
+    ]
+  },
+  {
+    "case": {
+      "age": "44",
+      "condition": "T2DM",
+      "flags": "suspected",
+      "expected": "Verify HbA1c"
+    },
+    "plain": "Manual review",
+    "enhanced": "Verify HbA1c",
+    "partial": "Verify HbA1c",
+    "trace": [
+      "R005 (P1): C02 + suspected -> Verify HbA1c"
+    ],
+    "ranked": [
+      "Verify HbA1c"
+    ]
+  },
+  {
+    "case": {
+      "age": "30",
+      "condition": "C03",
+      "flags": "confirmed eligible preferred",
+      "expected": "Review preferred plan for Unspecified uncomplicated asthma"
+    },
+    "plain": "Review preferred plan for Unspecified uncomplicated asthma",
+    "enhanced": "Review preferred plan for Unspecified uncomplicated asthma",
+    "partial": "Review preferred plan for Unspecified uncomplicated asthma",
+    "trace": [
+      "R010 (P2): C03 + confirmed -> review:C03",
+      "R011 (P2): review:C03 + eligible + preferred -> Review preferred plan for Unspecified uncomplicated asthma"
+    ],
+    "ranked": [
+      "Review preferred plan for Unspecified uncomplicated asthma"
+    ]
+  },
+  {
+    "case": {
+      "age": "25",
+      "condition": "Asthma NOS uncomplicated",
+      "flags": "complex",
+      "expected": "Refer for Unspecified uncomplicated asthma review"
+    },
+    "plain": "Manual review",
+    "enhanced": "Refer for Unspecified uncomplicated asthma review",
+    "partial": "Refer for Unspecified uncomplicated asthma review",
+    "trace": [
+      "R012 (P3): C03 + complex -> Refer for Unspecified uncomplicated asthma review"
+    ],
+    "ranked": [
+      "Refer for Unspecified uncomplicated asthma review"
+    ]
+  },
+  {
+    "case": {
+      "age": "34",
+      "condition": "C04",
+      "flags": "suspected",
+      "expected": "Verify Mood assessment"
+    },
+    "plain": "Verify Mood assessment",
+    "enhanced": "Verify Mood assessment",
+    "partial": "Verify Mood assessment",
+    "trace": [
+      "R013 (P1): C04 + suspected -> Verify Mood assessment"
+    ],
+    "ranked": [
+      "Verify Mood assessment"
+    ]
+  },
+  {
+    "case": {
+      "age": "57",
+      "condition": "Depression NOS",
+      "flags": "confirmed eligible preferred",
+      "expected": "Review preferred plan for Unspecified depression"
+    },
+    "plain": "Manual review",
+    "enhanced": "Review preferred plan for Unspecified depression",
+    "partial": "Review preferred plan for Unspecified depression",
+    "trace": [
+      "R014 (P2): C04 + confirmed -> review:C04",
+      "R015 (P2): review:C04 + eligible + preferred -> Review preferred plan for Unspecified depression"
+    ],
+    "ranked": [
+      "Review preferred plan for Unspecified depression"
+    ]
+  },
+  {
+    "case": {
+      "age": "39",
+      "condition": "C05",
+      "flags": "confirmed eligible preferred candidate:levothyroxine allergy:levothyroxine",
+      "expected": "Hold levothyroxine"
+    },
+    "plain": "Hold levothyroxine",
+    "enhanced": "Hold levothyroxine",
+    "partial": "Hold levothyroxine",
+    "trace": [
+      "R018 (P2): C05 + confirmed -> review:C05",
+      "R019 (P2): review:C05 + eligible + preferred -> Review preferred plan for Unspecified hypothyroidism",
+      "R231 (P4): candidate:levothyroxine + allergy:levothyroxine -> Hold levothyroxine"
+    ],
+    "ranked": [
+      "Hold levothyroxine"
+    ]
+  },
+  {
+    "case": {
+      "age": "42",
+      "condition": "Hypothyroidism NOS",
+      "flags": "suspected",
+      "expected": "Verify TSH"
+    },
+    "plain": "Manual review",
+    "enhanced": "Verify TSH",
+    "partial": "Manual review",
+    "trace": [
+      "R017 (P1): C05 + suspected -> Verify TSH"
+    ],
+    "ranked": [
+      "Verify TSH"
+    ]
+  },
+  {
+    "case": {
+      "age": "67",
+      "condition": "C06",
+      "flags": "confirmed eligible preferred",
+      "expected": "Review preferred plan for Unspecified hyperlipidaemia"
+    },
+    "plain": "Review preferred plan for Unspecified hyperlipidaemia",
+    "enhanced": "Review preferred plan for Unspecified hyperlipidaemia",
+    "partial": "Review preferred plan for Unspecified hyperlipidaemia",
+    "trace": [
+      "R022 (P2): C06 + confirmed -> review:C06",
+      "R023 (P2): review:C06 + eligible + preferred -> Review preferred plan for Unspecified hyperlipidaemia"
+    ],
+    "ranked": [
+      "Review preferred plan for Unspecified hyperlipidaemia"
+    ]
+  },
+  {
+    "case": {
+      "age": "56",
+      "condition": "Hyperlipidemia NOS",
+      "flags": "complex",
+      "expected": "Refer for Unspecified hyperlipidaemia review"
+    },
+    "plain": "Manual review",
+    "enhanced": "Refer for Unspecified hyperlipidaemia review",
+    "partial": "Refer for Unspecified hyperlipidaemia review",
+    "trace": [
+      "R024 (P3): C06 + complex -> Refer for Unspecified hyperlipidaemia review"
+    ],
+    "ranked": [
+      "Refer for Unspecified hyperlipidaemia review"
+    ]
+  },
+  {
+    "case": {
+      "age": "71",
+      "condition": "C07",
+      "flags": "complex",
+      "expected": "Refer for Unspecified COPD review"
+    },
+    "plain": "Refer for Unspecified COPD review",
+    "enhanced": "Refer for Unspecified COPD review",
+    "partial": "Refer for Unspecified COPD review",
+    "trace": [
+      "R028 (P3): C07 + complex -> Refer for Unspecified COPD review"
+    ],
+    "ranked": [
+      "Refer for Unspecified COPD review"
+    ]
+  },
+  {
+    "case": {
+      "age": "68",
+      "condition": "COPD NOS",
+      "flags": "suspected",
+      "expected": "Verify Pulmonary function test"
+    },
+    "plain": "Manual review",
+    "enhanced": "Verify Pulmonary function test",
+    "partial": "Verify Pulmonary function test",
+    "trace": [
+      "R025 (P1): C07 + suspected -> Verify Pulmonary function test"
+    ],
+    "ranked": [
+      "Verify Pulmonary function test"
+    ]
+  },
+  {
+    "case": {
+      "age": "45",
+      "condition": "C08",
+      "flags": "suspected",
+      "expected": "Verify Reflux history"
+    },
+    "plain": "Verify Reflux history",
+    "enhanced": "Verify Reflux history",
+    "partial": "Verify Reflux history",
+    "trace": [
+      "R029 (P1): C08 + suspected -> Verify Reflux history"
+    ],
+    "ranked": [
+      "Verify Reflux history"
+    ]
+  },
+  {
+    "case": {
+      "age": "35",
+      "condition": "GERD without esophagitis",
+      "flags": "confirmed eligible preferred",
+      "expected": "Review preferred plan for Reflux without oesophagitis"
+    },
+    "plain": "Manual review",
+    "enhanced": "Review preferred plan for Reflux without oesophagitis",
+    "partial": "Review preferred plan for Reflux without oesophagitis",
+    "trace": [
+      "R030 (P2): C08 + confirmed -> review:C08",
+      "R031 (P2): review:C08 + eligible + preferred -> Review preferred plan for Reflux without oesophagitis"
+    ],
+    "ranked": [
+      "Review preferred plan for Reflux without oesophagitis"
+    ]
+  },
+  {
+    "case": {
+      "age": "29",
+      "condition": "C09",
+      "flags": "confirmed eligible preferred candidate:sumatriptan allergy:sumatriptan",
+      "expected": "Hold sumatriptan"
+    },
+    "plain": "Hold sumatriptan",
+    "enhanced": "Hold sumatriptan",
+    "partial": "Hold sumatriptan",
+    "trace": [
+      "R034 (P2): C09 + confirmed -> review:C09",
+      "R035 (P2): review:C09 + eligible + preferred -> Review preferred plan for Unspecified migraine without status, not intractable",
+      "R218 (P4): candidate:sumatriptan + allergy:sumatriptan -> Hold sumatriptan"
+    ],
+    "ranked": [
+      "Hold sumatriptan"
+    ]
+  },
+  {
+    "case": {
+      "age": "38",
+      "condition": "Migraine NOS uncomplicated",
+      "flags": "suspected",
+      "expected": "Verify Headache diary"
+    },
+    "plain": "Manual review",
+    "enhanced": "Verify Headache diary",
+    "partial": "Manual review",
+    "trace": [
+      "R033 (P1): C09 + suspected -> Verify Headache diary"
+    ],
+    "ranked": [
+      "Verify Headache diary"
+    ]
+  },
+  {
+    "case": {
+      "age": "50",
+      "condition": "C10",
+      "flags": "suspected",
+      "expected": "Verify Ferritin"
+    },
+    "plain": "Verify Ferritin",
+    "enhanced": "Verify Ferritin",
+    "partial": "Verify Ferritin",
+    "trace": [
+      "R037 (P1): C10 + suspected -> Verify Ferritin"
+    ],
+    "ranked": [
+      "Verify Ferritin"
+    ]
+  },
+  {
+    "case": {
+      "age": "64",
+      "condition": "IDA NOS",
+      "flags": "complex",
+      "expected": "Refer for Unspecified iron deficiency anaemia review"
+    },
+    "plain": "Manual review",
+    "enhanced": "Refer for Unspecified iron deficiency anaemia review",
+    "partial": "Refer for Unspecified iron deficiency anaemia review",
+    "trace": [
+      "R040 (P3): C10 + complex -> Refer for Unspecified iron deficiency anaemia review"
+    ],
+    "ranked": [
+      "Refer for Unspecified iron deficiency anaemia review"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+age,condition,flags,expected
+53,C01,suspected,Verify ABPM
+47,HTN,confirmed eligible preferred,Review preferred plan for Essential hypertension
+61,C02,complex confirmed,Refer for Type 2 diabetes without complications review
+44,T2DM,suspected,Verify HbA1c
+30,C03,confirmed eligible preferred,Review preferred plan for Unspecified uncomplicated asthma
+25,Asthma NOS uncomplicated,complex,Refer for Unspecified uncomplicated asthma review
+34,C04,suspected,Verify Mood assessment
+57,Depression NOS,confirmed eligible preferred,Review preferred plan for Unspecified depression
+39,C05,confirmed eligible preferred candidate:levothyroxine allergy:levothyroxine,Hold levothyroxine
+42,Hypothyroidism NOS,suspected,Verify TSH
+67,C06,confirmed eligible preferred,Review preferred plan for Unspecified hyperlipidaemia
+56,Hyperlipidemia NOS,complex,Refer for Unspecified hyperlipidaemia review
+71,C07,complex,Refer for Unspecified COPD review
+68,COPD NOS,suspected,Verify Pulmonary function test
+45,C08,suspected,Verify Reflux history
+35,GERD without esophagitis,confirmed eligible preferred,Review preferred plan for Reflux without oesophagitis
+29,C09,confirmed eligible preferred candidate:sumatriptan allergy:sumatriptan,Hold sumatriptan
+38,Migraine NOS uncomplicated,suspected,Verify Headache diary
+50,C10,suspected,Verify Ferritin
+64,IDA NOS,complex,Refer for Unspecified iron deficiency anaemia review

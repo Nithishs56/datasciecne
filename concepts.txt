@@ -1,0 +1,40 @@
+Essential hypertension|ABPM|HTN|I10
+Type 2 diabetes without complications|HbA1c|T2DM|E11.9
+Unspecified uncomplicated asthma|Spirometry|Asthma NOS uncomplicated|J45.909
+Unspecified depression|Mood assessment|Depression NOS|F32.A
+Unspecified hypothyroidism|TSH|Hypothyroidism NOS|E03.9
+Unspecified hyperlipidaemia|Lipid panel|Hyperlipidemia NOS|E78.5
+Unspecified COPD|Pulmonary function test|COPD NOS|J44.9
+Reflux without oesophagitis|Reflux history|GERD without esophagitis|K21.9
+Unspecified migraine without status, not intractable|Headache diary|Migraine NOS uncomplicated|G43.909
+Unspecified iron deficiency anaemia|Ferritin|IDA NOS|D50.9
+Chronic kidney disease|eGFR
+Gout|Serum urate
+Osteoarthritis|Joint examination
+Osteoporosis|Bone density
+Anxiety|Anxiety assessment
+Insomnia|Sleep diary
+Allergic rhinitis|Nasal examination
+Eczema|Skin examination
+Psoriasis|Skin area assessment
+Acne|Lesion count
+Obesity|BMI
+Atrial fibrillation|ECG
+Heart failure|Echocardiogram
+Coronary artery disease|Cardiac history
+Epilepsy|Seizure diary
+Parkinson disease|Motor assessment
+Dementia|Cognitive assessment
+Cataract|Slit lamp examination
+Glaucoma|Tonometry
+Hearing loss|Audiometry
+Otitis media|Otoscopy
+Sinusitis|Sinus assessment
+Urinary tract infection|Urine culture
+Kidney stones|Renal ultrasound
+Coeliac disease|Tissue transglutaminase
+Fatty liver disease|Liver ultrasound
+Irritable bowel syndrome|Bowel history
+Vitamin B12 deficiency|Serum B12
+Hyperthyroidism|Free T4
+Sleep apnoea|Sleep study

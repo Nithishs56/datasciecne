@@ -1,0 +1,8 @@
+amlodipine losartan telmisartan ramipril lisinopril enalapril valsartan indapamide chlorthalidone hydrochlorothiazide
+metformin glipizide gliclazide sitagliptin linagliptin empagliflozin dapagliflozin semaglutide liraglutide pioglitazone
+salbutamol budesonide formoterol fluticasone montelukast ipratropium tiotropium beclometasone prednisolone salmeterol
+sertraline fluoxetine escitalopram citalopram duloxetine venlafaxine mirtazapine paroxetine amitriptyline trazodone
+atorvastatin pravastatin rosuvastatin simvastatin ezetimibe aspirin clopidogrel warfarin apixaban rivaroxaban
+ibuprofen naproxen paracetamol diclofenac celecoxib allopurinol colchicine sumatriptan gabapentin pregabalin
+amoxicillin azithromycin doxycycline clarithromycin nitrofurantoin ciprofloxacin cefalexin trimethoprim metronidazole cefuroxime
+levothyroxine carbimazole omeprazole pantoprazole famotidine cetirizine loratadine furosemide spironolactone bisoprolol

@@ -1,0 +1,1179 @@
+@prefix c: <https://example.org/clinic/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+c:A2 a owl:NamedIndividual,
+        c:Review ;
+    rdfs:label "Review preferred option" ;
+    c:cites c:P2 .
+
+c:A3 a owl:NamedIndividual,
+        c:Referral ;
+    rdfs:label "Escalate complex case" ;
+    c:cites c:P3 .
+
+c:A4 a owl:NamedIndividual,
+        c:Hold ;
+    rdfs:label "Suspend conflicting candidate" ;
+    c:cites c:P4 .
+
+c:AgeGroup a owl:Class ;
+    rdfs:subClassOf c:Characteristic .
+
+c:Allergy a owl:Class ;
+    rdfs:subClassOf c:Characteristic .
+
+c:C02 a owl:NamedIndividual,
+        c:Endocrine ;
+    rdfs:label "Type 2 diabetes without complications" ;
+    c:alias "T2DM" ;
+    c:code "E11.9" ;
+    c:requiresCheck c:T02 .
+
+c:C03 a owl:NamedIndividual,
+        c:Airway ;
+    rdfs:label "Unspecified uncomplicated asthma" ;
+    c:alias "Asthma NOS uncomplicated" ;
+    c:code "J45.909" ;
+    c:requiresCheck c:T03 .
+
+c:C04 a owl:NamedIndividual,
+        c:Mental ;
+    rdfs:label "Unspecified depression" ;
+    c:alias "Depression NOS" ;
+    c:code "F32.A" ;
+    c:requiresCheck c:T04 .
+
+c:C05 a owl:NamedIndividual,
+        c:Endocrine ;
+    rdfs:label "Unspecified hypothyroidism" ;
+    c:alias "Hypothyroidism NOS" ;
+    c:code "E03.9" ;
+    c:requiresCheck c:T05 .
+
+c:C06 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Unspecified hyperlipidaemia" ;
+    c:alias "Hyperlipidemia NOS" ;
+    c:code "E78.5" ;
+    c:requiresCheck c:T06 .
+
+c:C07 a owl:NamedIndividual,
+        c:Airway ;
+    rdfs:label "Unspecified COPD" ;
+    c:alias "COPD NOS" ;
+    c:code "J44.9" ;
+    c:requiresCheck c:T07 .
+
+c:C08 a owl:NamedIndividual,
+        c:Digestive ;
+    rdfs:label "Reflux without oesophagitis" ;
+    c:alias "GERD without esophagitis" ;
+    c:code "K21.9" ;
+    c:requiresCheck c:T08 .
+
+c:C09 a owl:NamedIndividual,
+        c:Neurologic ;
+    rdfs:label "Unspecified migraine without status, not intractable" ;
+    c:alias "Migraine NOS uncomplicated" ;
+    c:code "G43.909" ;
+    c:requiresCheck c:T09 .
+
+c:C10 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Unspecified iron deficiency anaemia" ;
+    c:alias "IDA NOS" ;
+    c:code "D50.9" ;
+    c:requiresCheck c:T10 .
+
+c:C11 a owl:NamedIndividual,
+        c:Renal ;
+    rdfs:label "Chronic kidney disease" ;
+    c:requiresCheck c:T11 .
+
+c:C12 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Gout" ;
+    c:requiresCheck c:T12 .
+
+c:C13 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Osteoarthritis" ;
+    c:requiresCheck c:T13 .
+
+c:C14 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Osteoporosis" ;
+    c:requiresCheck c:T14 .
+
+c:C15 a owl:NamedIndividual,
+        c:Mental ;
+    rdfs:label "Anxiety" ;
+    c:requiresCheck c:T15 .
+
+c:C16 a owl:NamedIndividual,
+        c:Mental ;
+    rdfs:label "Insomnia" ;
+    c:requiresCheck c:T16 .
+
+c:C17 a owl:NamedIndividual,
+        c:Airway ;
+    rdfs:label "Allergic rhinitis" ;
+    c:requiresCheck c:T17 .
+
+c:C18 a owl:NamedIndividual,
+        c:Skin ;
+    rdfs:label "Eczema" ;
+    c:requiresCheck c:T18 .
+
+c:C19 a owl:NamedIndividual,
+        c:Skin ;
+    rdfs:label "Psoriasis" ;
+    c:requiresCheck c:T19 .
+
+c:C20 a owl:NamedIndividual,
+        c:Skin ;
+    rdfs:label "Acne" ;
+    c:requiresCheck c:T20 .
+
+c:C21 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Obesity" ;
+    c:requiresCheck c:T21 .
+
+c:C22 a owl:NamedIndividual,
+        c:Cardiac ;
+    rdfs:label "Atrial fibrillation" ;
+    c:requiresCheck c:T22 .
+
+c:C23 a owl:NamedIndividual,
+        c:Cardiac ;
+    rdfs:label "Heart failure" ;
+    c:requiresCheck c:T23 .
+
+c:C24 a owl:NamedIndividual,
+        c:Cardiac ;
+    rdfs:label "Coronary artery disease" ;
+    c:requiresCheck c:T24 .
+
+c:C25 a owl:NamedIndividual,
+        c:Neurologic ;
+    rdfs:label "Epilepsy" ;
+    c:requiresCheck c:T25 .
+
+c:C26 a owl:NamedIndividual,
+        c:Neurologic ;
+    rdfs:label "Parkinson disease" ;
+    c:requiresCheck c:T26 .
+
+c:C27 a owl:NamedIndividual,
+        c:Neurologic ;
+    rdfs:label "Dementia" ;
+    c:requiresCheck c:T27 .
+
+c:C28 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Cataract" ;
+    c:requiresCheck c:T28 .
+
+c:C29 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Glaucoma" ;
+    c:requiresCheck c:T29 .
+
+c:C30 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Hearing loss" ;
+    c:requiresCheck c:T30 .
+
+c:C31 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Otitis media" ;
+    c:requiresCheck c:T31 .
+
+c:C32 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Sinusitis" ;
+    c:requiresCheck c:T32 .
+
+c:C33 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Urinary tract infection" ;
+    c:requiresCheck c:T33 .
+
+c:C34 a owl:NamedIndividual,
+        c:Renal ;
+    rdfs:label "Kidney stones" ;
+    c:requiresCheck c:T34 .
+
+c:C35 a owl:NamedIndividual,
+        c:Digestive ;
+    rdfs:label "Coeliac disease" ;
+    c:requiresCheck c:T35 .
+
+c:C36 a owl:NamedIndividual,
+        c:Digestive ;
+    rdfs:label "Fatty liver disease" ;
+    c:requiresCheck c:T36 .
+
+c:C37 a owl:NamedIndividual,
+        c:Digestive ;
+    rdfs:label "Irritable bowel syndrome" ;
+    c:requiresCheck c:T37 .
+
+c:C38 a owl:NamedIndividual,
+        c:OtherCondition ;
+    rdfs:label "Vitamin B12 deficiency" ;
+    c:requiresCheck c:T38 .
+
+c:C39 a owl:NamedIndividual,
+        c:Endocrine ;
+    rdfs:label "Hyperthyroidism" ;
+    c:requiresCheck c:T39 .
+
+c:C40 a owl:NamedIndividual,
+        c:Airway ;
+    rdfs:label "Sleep apnoea" ;
+    c:requiresCheck c:T40 .
+
+c:E1 a owl:NamedIndividual,
+        c:Encounter ;
+    rdfs:label "Visit 1" ;
+    c:hasPatient c:U1 .
+
+c:Guideline a owl:Class ;
+    rdfs:subClassOf c:Source .
+
+c:Imaging a owl:Class ;
+    rdfs:subClassOf c:Investigation .
+
+c:LabTest a owl:Class ;
+    rdfs:subClassOf c:Investigation .
+
+c:Preference a owl:Class ;
+    rdfs:subClassOf c:Characteristic .
+
+c:RiskFlag a owl:Class ;
+    rdfs:subClassOf c:Characteristic .
+
+c:age a owl:DatatypeProperty .
+
+c:alias a owl:DatatypeProperty .
+
+c:allergicTo a owl:ObjectProperty .
+
+c:allopurinol a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "allopurinol" .
+
+c:amitriptyline a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "amitriptyline" .
+
+c:amlodipine a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "amlodipine" .
+
+c:amoxicillin a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "amoxicillin" .
+
+c:apixaban a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "apixaban" .
+
+c:aspirin a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "aspirin" .
+
+c:atorvastatin a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "atorvastatin" .
+
+c:azithromycin a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "azithromycin" .
+
+c:beclometasone a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "beclometasone" .
+
+c:bisoprolol a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "bisoprolol" .
+
+c:blocks a owl:ObjectProperty .
+
+c:budesonide a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "budesonide" .
+
+c:carbimazole a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "carbimazole" .
+
+c:cefalexin a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "cefalexin" .
+
+c:cefuroxime a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "cefuroxime" .
+
+c:celecoxib a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "celecoxib" .
+
+c:cetirizine a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "cetirizine" .
+
+c:chlorthalidone a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "chlorthalidone" .
+
+c:ciprofloxacin a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "ciprofloxacin" .
+
+c:citalopram a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "citalopram" .
+
+c:cites a owl:ObjectProperty .
+
+c:clarithromycin a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "clarithromycin" .
+
+c:clopidogrel a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "clopidogrel" .
+
+c:code a owl:DatatypeProperty .
+
+c:colchicine a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "colchicine" .
+
+c:complex a owl:NamedIndividual,
+        c:Characteristic ;
+    rdfs:label "complex" .
+
+c:confirmed a owl:NamedIndividual,
+        c:Characteristic ;
+    rdfs:label "confirmed" .
+
+c:dapagliflozin a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "dapagliflozin" .
+
+c:date a owl:DatatypeProperty .
+
+c:diclofenac a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "diclofenac" .
+
+c:dose a owl:DatatypeProperty .
+
+c:doxycycline a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "doxycycline" .
+
+c:duloxetine a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "duloxetine" .
+
+c:eligible a owl:NamedIndividual,
+        c:Characteristic ;
+    rdfs:label "eligible" .
+
+c:empagliflozin a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "empagliflozin" .
+
+c:enalapril a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "enalapril" .
+
+c:escitalopram a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "escitalopram" .
+
+c:ezetimibe a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "ezetimibe" .
+
+c:famotidine a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "famotidine" .
+
+c:fluoxetine a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "fluoxetine" .
+
+c:fluticasone a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "fluticasone" .
+
+c:formoterol a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "formoterol" .
+
+c:frequency a owl:DatatypeProperty .
+
+c:furosemide a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "furosemide" .
+
+c:gabapentin a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "gabapentin" .
+
+c:gliclazide a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "gliclazide" .
+
+c:glipizide a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "glipizide" .
+
+c:hasAlternative a owl:ObjectProperty .
+
+c:hasCharacteristic a owl:ObjectProperty .
+
+c:hasComorbidity a owl:ObjectProperty .
+
+c:hasEncounter a owl:ObjectProperty .
+
+c:hasFinding a owl:ObjectProperty .
+
+c:hasInvestigation a owl:ObjectProperty .
+
+c:hasPreference a owl:ObjectProperty .
+
+c:hasRecommendation a owl:ObjectProperty .
+
+c:hasRisk a owl:ObjectProperty .
+
+c:hasSource a owl:ObjectProperty .
+
+c:hasSymptom a owl:ObjectProperty .
+
+c:hydrochlorothiazide a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "hydrochlorothiazide" .
+
+c:ibuprofen a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "ibuprofen" .
+
+c:indapamide a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "indapamide" .
+
+c:interactsWith a owl:ObjectProperty .
+
+c:ipratropium a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "ipratropium" .
+
+c:levothyroxine a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "levothyroxine" .
+
+c:linagliptin a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "linagliptin" .
+
+c:liraglutide a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "liraglutide" .
+
+c:lisinopril a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "lisinopril" .
+
+c:loratadine a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "loratadine" .
+
+c:losartan a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "losartan" .
+
+c:metformin a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "metformin" .
+
+c:metronidazole a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "metronidazole" .
+
+c:mirtazapine a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "mirtazapine" .
+
+c:montelukast a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "montelukast" .
+
+c:naproxen a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "naproxen" .
+
+c:nitrofurantoin a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "nitrofurantoin" .
+
+c:note a owl:DatatypeProperty .
+
+c:omeprazole a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "omeprazole" .
+
+c:pantoprazole a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "pantoprazole" .
+
+c:paracetamol a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "paracetamol" .
+
+c:paragraph a owl:DatatypeProperty .
+
+c:paroxetine a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "paroxetine" .
+
+c:patientCheck a owl:ObjectProperty ;
+    owl:propertyChainAxiom ( c:hasCondition c:requiresCheck ) .
+
+c:pioglitazone a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "pioglitazone" .
+
+c:pravastatin a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "pravastatin" .
+
+c:prednisolone a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "prednisolone" .
+
+c:preferred a owl:NamedIndividual,
+        c:Characteristic ;
+    rdfs:label "preferred" .
+
+c:prefers a owl:ObjectProperty .
+
+c:pregabalin a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "pregabalin" .
+
+c:priority a owl:DatatypeProperty .
+
+c:ramipril a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "ramipril" .
+
+c:refersTo a owl:ObjectProperty .
+
+c:replaces a owl:ObjectProperty .
+
+c:reviewedBy a owl:ObjectProperty .
+
+c:rivaroxaban a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "rivaroxaban" .
+
+c:rosuvastatin a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "rosuvastatin" .
+
+c:route a owl:DatatypeProperty .
+
+c:salbutamol a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "salbutamol" .
+
+c:salmeterol a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "salmeterol" .
+
+c:semaglutide a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "semaglutide" .
+
+c:sertraline a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "sertraline" .
+
+c:severity a owl:DatatypeProperty .
+
+c:simvastatin a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "simvastatin" .
+
+c:sitagliptin a owl:NamedIndividual,
+        c:DiabetesDrug ;
+    rdfs:label "sitagliptin" .
+
+c:spironolactone a owl:NamedIndividual,
+        c:OtherDrug ;
+    rdfs:label "spironolactone" .
+
+c:status a owl:DatatypeProperty .
+
+c:suggests a owl:ObjectProperty .
+
+c:sumatriptan a owl:NamedIndividual,
+        c:PainOrNeuroDrug ;
+    rdfs:label "sumatriptan" .
+
+c:suspected a owl:NamedIndividual,
+        c:Characteristic ;
+    rdfs:label "suspected" .
+
+c:sym_anorexia a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "anorexia" .
+
+c:sym_anxiety a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "anxiety" .
+
+c:sym_bloating a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "bloating" .
+
+c:sym_breathlessness a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "breathlessness" .
+
+c:sym_bruising a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "bruising" .
+
+c:sym_chills a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "chills" .
+
+c:sym_confusion a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "confusion" .
+
+c:sym_constipation a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "constipation" .
+
+c:sym_cough a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "cough" .
+
+c:sym_cramps a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "cramps" .
+
+c:sym_diarrhoea a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "diarrhoea" .
+
+c:sym_dizziness a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "dizziness" .
+
+c:sym_dysphagia a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "dysphagia" .
+
+c:sym_dysuria a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "dysuria" .
+
+c:sym_earache a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "earache" .
+
+c:sym_fatigue a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "fatigue" .
+
+c:sym_fever a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "fever" .
+
+c:sym_flushing a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "flushing" .
+
+c:sym_haematuria a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "haematuria" .
+
+c:sym_heartburn a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "heartburn" .
+
+c:sym_hiccups a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "hiccups" .
+
+c:sym_hoarseness a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "hoarseness" .
+
+c:sym_insomnia a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "insomnia" .
+
+c:sym_itching a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "itching" .
+
+c:sym_jaundice a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "jaundice" .
+
+c:sym_malaise a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "malaise" .
+
+c:sym_nausea a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "nausea" .
+
+c:sym_nocturia a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "nocturia" .
+
+c:sym_numbness a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "numbness" .
+
+c:sym_pain a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "pain" .
+
+c:sym_palpitations a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "palpitations" .
+
+c:sym_photophobia a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "photophobia" .
+
+c:sym_polyuria a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "polyuria" .
+
+c:sym_rash a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "rash" .
+
+c:sym_reflux a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "reflux" .
+
+c:sym_sneezing a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "sneezing" .
+
+c:sym_snoring a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "snoring" .
+
+c:sym_stiffness a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "stiffness" .
+
+c:sym_sweating a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "sweating" .
+
+c:sym_swelling a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "swelling" .
+
+c:sym_syncope a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "syncope" .
+
+c:sym_thirst a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "thirst" .
+
+c:sym_tingling a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "tingling" .
+
+c:sym_tinnitus a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "tinnitus" .
+
+c:sym_tremor a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "tremor" .
+
+c:sym_vertigo a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "vertigo" .
+
+c:sym_vomiting a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "vomiting" .
+
+c:sym_weakness a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "weakness" .
+
+c:sym_wheeze a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "wheeze" .
+
+c:takesDrug a owl:ObjectProperty .
+
+c:telmisartan a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "telmisartan" .
+
+c:tiotropium a owl:NamedIndividual,
+        c:AirwayDrug ;
+    rdfs:label "tiotropium" .
+
+c:trazodone a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "trazodone" .
+
+c:trimethoprim a owl:NamedIndividual,
+        c:Antibiotic ;
+    rdfs:label "trimethoprim" .
+
+c:unit a owl:DatatypeProperty .
+
+c:valsartan a owl:NamedIndividual,
+        c:CardiovascularDrug ;
+    rdfs:label "valsartan" .
+
+c:value a owl:DatatypeProperty .
+
+c:venlafaxine a owl:NamedIndividual,
+        c:MoodDrug ;
+    rdfs:label "venlafaxine" .
+
+c:version a owl:DatatypeProperty .
+
+c:warfarin a owl:NamedIndividual,
+        c:LipidOrClotDrug ;
+    rdfs:label "warfarin" .
+
+c:A1 a owl:NamedIndividual,
+        c:Confirmation ;
+    rdfs:label "Check supporting evidence" ;
+    c:cites c:P1 .
+
+c:C01 a owl:NamedIndividual,
+        c:Cardiac ;
+    rdfs:label "Essential hypertension" ;
+    c:alias "HTN" ;
+    c:code "I10" ;
+    c:requiresCheck c:T01 ;
+    c:suggests c:A1 .
+
+c:Confirmation a owl:Class ;
+    rdfs:subClassOf c:Recommendation .
+
+c:Encounter a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty c:hasPatient ],
+        c:Concept .
+
+c:Hold a owl:Class ;
+    rdfs:subClassOf c:Recommendation .
+
+c:P1 a owl:NamedIndividual,
+        c:Policy ;
+    rdfs:label "Synthetic policy 1" .
+
+c:P2 a owl:NamedIndividual,
+        c:Policy ;
+    rdfs:label "Synthetic policy 2" .
+
+c:P3 a owl:NamedIndividual,
+        c:Policy ;
+    rdfs:label "Synthetic policy 3" .
+
+c:P4 a owl:NamedIndividual,
+        c:Policy ;
+    rdfs:label "Synthetic policy 4" .
+
+c:Patient a owl:Class ;
+    rdfs:subClassOf c:Concept .
+
+c:Referral a owl:Class ;
+    rdfs:subClassOf c:Recommendation .
+
+c:Review a owl:Class ;
+    rdfs:subClassOf c:Recommendation .
+
+c:T01 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "ABPM" .
+
+c:T02 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "HbA1c" .
+
+c:T03 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Spirometry" .
+
+c:T04 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Mood assessment" .
+
+c:T05 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "TSH" .
+
+c:T06 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Lipid panel" .
+
+c:T07 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Pulmonary function test" .
+
+c:T08 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Reflux history" .
+
+c:T09 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Headache diary" .
+
+c:T10 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Ferritin" .
+
+c:T11 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "eGFR" .
+
+c:T12 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Serum urate" .
+
+c:T13 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Joint examination" .
+
+c:T14 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Bone density" .
+
+c:T15 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Anxiety assessment" .
+
+c:T16 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Sleep diary" .
+
+c:T17 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Nasal examination" .
+
+c:T18 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Skin examination" .
+
+c:T19 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Skin area assessment" .
+
+c:T20 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Lesion count" .
+
+c:T21 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "BMI" .
+
+c:T22 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "ECG" .
+
+c:T23 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Echocardiogram" .
+
+c:T24 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Cardiac history" .
+
+c:T25 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Seizure diary" .
+
+c:T26 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Motor assessment" .
+
+c:T27 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Cognitive assessment" .
+
+c:T28 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Slit lamp examination" .
+
+c:T29 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Tonometry" .
+
+c:T30 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Audiometry" .
+
+c:T31 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Otoscopy" .
+
+c:T32 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Sinus assessment" .
+
+c:T33 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Urine culture" .
+
+c:T34 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Renal ultrasound" .
+
+c:T35 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Tissue transglutaminase" .
+
+c:T36 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Liver ultrasound" .
+
+c:T37 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Bowel history" .
+
+c:T38 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Serum B12" .
+
+c:T39 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Free T4" .
+
+c:T40 a owl:NamedIndividual,
+        c:Assessment ;
+    rdfs:label "Sleep study" .
+
+c:U1 a owl:NamedIndividual,
+        c:Patient ;
+    rdfs:label "Synthetic adult" ;
+    c:hasCondition c:C01 ;
+    c:hasSymptom c:sym_headache .
+
+c:hasCondition a owl:ObjectProperty .
+
+c:hasPatient a owl:ObjectProperty .
+
+c:requiresCheck a owl:ObjectProperty .
+
+c:sym_headache a owl:NamedIndividual,
+        c:Symptom ;
+    rdfs:label "headache" .
+
+c:Renal a owl:Class ;
+    rdfs:subClassOf c:Condition .
+
+c:Source a owl:Class ;
+    rdfs:subClassOf c:Concept .
+
+c:Endocrine a owl:Class ;
+    rdfs:subClassOf c:Condition .
+
+c:Mental a owl:Class ;
+    rdfs:subClassOf c:Condition .
+
+c:Skin a owl:Class ;
+    rdfs:subClassOf c:Condition .
+
+c:Airway a owl:Class ;
+    rdfs:subClassOf c:Condition .
+
+c:Cardiac a owl:Class ;
+    rdfs:subClassOf c:Condition .
+
+c:Digestive a owl:Class ;
+    rdfs:subClassOf c:Condition .
+
+c:Investigation a owl:Class ;
+    rdfs:subClassOf c:Concept .
+
+c:Neurologic a owl:Class ;
+    rdfs:subClassOf c:Condition .
+
+c:Policy a owl:Class ;
+    rdfs:subClassOf c:Source .
+
+c:Recommendation a owl:Class ;
+    rdfs:subClassOf c:Concept .
+
+c:Characteristic a owl:Class ;
+    rdfs:subClassOf c:Concept .
+
+c:Concept a owl:Class .
+
+c:Condition a owl:Class ;
+    rdfs:subClassOf c:Concept ;
+    owl:disjointWith c:Drug .
+
+c:Drug a owl:Class ;
+    rdfs:subClassOf c:Concept .
+
+c:AirwayDrug a owl:Class ;
+    rdfs:subClassOf c:Drug .
+
+c:Antibiotic a owl:Class ;
+    rdfs:subClassOf c:Drug .
+
+c:CardiovascularDrug a owl:Class ;
+    rdfs:subClassOf c:Drug .
+
+c:DiabetesDrug a owl:Class ;
+    rdfs:subClassOf c:Drug .
+
+c:LipidOrClotDrug a owl:Class ;
+    rdfs:subClassOf c:Drug .
+
+c:MoodDrug a owl:Class ;
+    rdfs:subClassOf c:Drug .
+
+c:OtherDrug a owl:Class ;
+    rdfs:subClassOf c:Drug .
+
+c:PainOrNeuroDrug a owl:Class ;
+    rdfs:subClassOf c:Drug .
+
+c:OtherCondition a owl:Class ;
+    rdfs:subClassOf c:Condition .
+
+c:Assessment a owl:Class ;
+    rdfs:subClassOf c:Investigation .
+
+c:Symptom a owl:Class ;
+    rdfs:subClassOf c:Concept ;
+    owl:disjointWith c:Investigation .
+

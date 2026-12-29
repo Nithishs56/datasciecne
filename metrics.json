@@ -1,0 +1,131 @@
+{
+  "cleanErrors": [],
+  "dirtyErrors": [
+    "Disjoint classes https://example.org/clinic/Condition and https://example.org/clinic/Drug have a common individual https://example.org/clinic/C01"
+  ],
+  "bottom": [],
+  "basic": [
+    2431.63,
+    7777.2
+  ],
+  "strict": [
+    2709.02,
+    3130.6
+  ],
+  "query": [
+    4436.52,
+    12161.63
+  ],
+  "forward": 478,
+  "backward": 2,
+  "noTrace": [
+    6483.14,
+    11713.88
+  ],
+  "trace": [
+    6422.47,
+    12129.62
+  ],
+  "gaps": 6,
+  "stress": [
+    [
+      "C01",
+      "suspected"
+    ],
+    [
+      "HTN",
+      "confirmed",
+      "eligible",
+      "preferred"
+    ],
+    [
+      "C02",
+      "complex",
+      "confirmed"
+    ],
+    [
+      "T2DM",
+      "suspected"
+    ],
+    [
+      "C03",
+      "confirmed",
+      "eligible",
+      "preferred"
+    ],
+    [
+      "Asthma NOS uncomplicated",
+      "complex"
+    ],
+    [
+      "C04",
+      "suspected"
+    ],
+    [
+      "Depression NOS",
+      "confirmed",
+      "eligible",
+      "preferred"
+    ],
+    [
+      "C05",
+      "confirmed",
+      "eligible",
+      "preferred",
+      "candidate:levothyroxine",
+      "allergy:levothyroxine"
+    ],
+    [
+      "Hypothyroidism NOS",
+      "suspected"
+    ],
+    [
+      "C06",
+      "confirmed",
+      "eligible",
+      "preferred"
+    ],
+    [
+      "Hyperlipidemia NOS",
+      "complex"
+    ],
+    [
+      "C07",
+      "complex"
+    ],
+    [
+      "COPD NOS",
+      "suspected"
+    ],
+    [
+      "rare0",
+      "complex"
+    ],
+    [
+      "rare1",
+      "complex"
+    ],
+    [
+      "rare2",
+      "complex"
+    ],
+    [
+      "C11",
+      "C02",
+      "confirmed"
+    ],
+    [
+      "C11",
+      "C02",
+      "confirmed"
+    ],
+    [
+      "C11",
+      "C02",
+      "confirmed"
+    ]
+  ],
+  "plain": 10,
+  "enhanced": 20,
+  "partial": 16
+}
